@@ -1,0 +1,66 @@
+wandb: Starting wandb agent 🕵️
+2025-08-28 22:26:43,338 - wandb.wandb_agent - INFO - Running runs: []
+2025-08-28 22:26:43,512 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:26:43,512 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.6
+	learning_rate: 8e-05
+2025-08-28 22:26:43,515 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.6 --learning_rate=8e-05
+2025-08-28 22:26:48,525 - wandb.wandb_agent - INFO - Running runs: ['mtc6myfp']
+usage: main_10fold_experiment.py [-h] [-c C]
+main_10fold_experiment.py: error: unrecognized arguments: --decay=0.6 --learning_rate=8e-05
+2025-08-28 22:26:53,581 - wandb.wandb_agent - INFO - Cleaning up finished run: mtc6myfp
+2025-08-28 22:26:53,784 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:26:53,784 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.6
+	learning_rate: 0.00016
+2025-08-28 22:26:53,786 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.6 --learning_rate=0.00016
+2025-08-28 22:26:58,793 - wandb.wandb_agent - INFO - Running runs: ['5pz52ssi']
+usage: main_10fold_experiment.py [-h] [-c C]
+main_10fold_experiment.py: error: unrecognized arguments: --decay=0.6 --learning_rate=0.00016
+2025-08-28 22:27:03,852 - wandb.wandb_agent - INFO - Cleaning up finished run: 5pz52ssi
+2025-08-28 22:27:04,117 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:27:04,117 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.6
+	learning_rate: 0.00032
+2025-08-28 22:27:04,120 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.6 --learning_rate=0.00032
+2025-08-28 22:27:09,129 - wandb.wandb_agent - INFO - Running runs: ['wj7zqtxz']
+usage: main_10fold_experiment.py [-h] [-c C]
+main_10fold_experiment.py: error: unrecognized arguments: --decay=0.6 --learning_rate=0.00032
+2025-08-28 22:27:14,201 - wandb.wandb_agent - ERROR - Detected 3 failed runs in the first 60 seconds, shutting down.
+2025-08-28 22:27:14,202 - wandb.wandb_agent - INFO - To disable this check set WANDB_AGENT_DISABLE_FLAPPING=true
+wandb: Terminating and syncing runs. Press ctrl-c to kill.
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Thu Aug 28 22:27:14 2025
+Driver Version                            : 580.65.06
+CUDA Version                              : 13.0
+
+Attached GPUs                             : 1
+GPU 00000000:15:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes                   : None
+
+Thu Aug 28 22:27:14 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Quadro RTX 8000                On  |   00000000:15:00.0 Off |                    0 |
+| 33%   27C    P8             23W /  260W |       1MiB /  46080MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+

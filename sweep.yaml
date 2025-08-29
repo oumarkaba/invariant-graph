@@ -1,0 +1,16 @@
+entity: oumarkaba
+project: invariant-graph-networks
+method: grid
+parameters:
+  learning_rate:
+    values: [0.00008, 0.00016, 0.00032, 0.00064, 0.00128]
+  decay:
+    values: [0.6, 0.9]
+  dataset_name:
+    values: ["NCI1", "PROTEINS", "DD", "MUTAG"]
+program: main_scripts/main_10fold_experiment.py
+command:
+  - ${env}
+  - ${interpreter}
+  - ${program}
+  - --config=./configs/parameter_search_config.json

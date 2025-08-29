@@ -19,7 +19,7 @@ def write_to_file_doc(train_acc, train_loss, test_acc, test_loss, epoch, config)
     else:
         f = pd.DataFrame(columns=columns)
     val = [config.exp_name, epoch, train_loss, train_acc, test_loss, test_acc, config.timestamp]
-    f = f.append(pd.DataFrame([val], columns=columns))
+    f = f._append(pd.DataFrame([val], columns=columns))
     f.to_csv(directory + '/exp_summary.csv')
 
 

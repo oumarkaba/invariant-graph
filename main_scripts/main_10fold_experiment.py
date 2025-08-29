@@ -1,22 +1,15 @@
 import os
 import sys
+# Add the project root to sys.path so imports work when running directly
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-sys.path.append('../data_loader/')
-from data_generator import DataGenerator
-
-sys.path.append('../models/')
-from invariant_basic import invariant_basic
-
-sys.path.append('../trainers/')
-from trainer import Trainer
-
-sys.path.append('../utils/')
-from data_generator import DataGenerator
-from config import process_config
-from dirs import create_dirs
-import doc_utils
-from utils import get_args
-
+from data_loader.data_generator import DataGenerator
+from models.invariant_basic import invariant_basic
+from trainers.trainer import Trainer
+from utils.config import process_config
+from utils.dirs import create_dirs
+from utils import doc_utils
+from utils.utils import get_args
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
@@ -25,10 +18,27 @@ import torch.optim as optim
 import numpy as np
 np.random.seed(100)
 
+import wandb
+
 def process(config, exp, fold):
     print("Experiment num = {0}\nFold num = {1}".format(exp, fold))
     # create your data generator
     config.num_fold = fold
+    # Initialize wandb for each run
+    wandb.init(
+        project="invariant-graph-networks",
+        entity="oumarkaba",
+        config=dict(vars(config)),  # log all config params
+        name=f"exp{exp}_fold{fold}",
+        reinit=True
+    )
+    # Overwrite config with sweep values if present
+    if hasattr(wandb.config, 'learning_rate'):
+        config.learning_rate = wandb.config.learning_rate
+    if hasattr(wandb.config, 'decay'):
+        config.decay = wandb.config.decay
+    if hasattr(wandb.config, 'dataset_name'):
+        config.dataset_name = wandb.config.dataset_name
     data = DataGenerator(config)
     # create an instance of the model you want
     model = invariant_basic(config, data)
@@ -36,9 +46,12 @@ def process(config, exp, fold):
     trainer = Trainer(model, data, config)
     # here you train your model
     acc, loss = trainer.train()
+    # Log metrics to wandb
+    wandb.log({"val_acc": acc, "val_loss": loss})
     acc = []
     loss = []
     doc_utils.doc_results(acc, loss, exp, fold, config.summary_dir)
+    wandb.finish()
 
 def main():
     # capture the config path from the run arguments

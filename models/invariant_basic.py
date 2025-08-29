@@ -4,8 +4,7 @@ import torch.nn.functional as F
 import torch.optim as optim 
 
 import sys
-sys.path.append('../layers/')
-import equivariant_linear_pytorch as eq
+import layers.equivariant_linear_pytorch as eq
 
 class invariant_basic(nn.Module):
     def __init__(self, config, data):

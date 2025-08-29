@@ -1,8 +1,7 @@
 import numpy as np
-import data_helper as helper
+import data_loader.data_helper as helper
 import sys
-sys.path.append('../utils/')
-import config
+from utils import config
 
 
 class DataGenerator:

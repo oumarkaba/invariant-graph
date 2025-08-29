@@ -32,7 +32,7 @@ def load_dataset(ds_name):
                     curr_graph[j, int(vertex[k]), 0] = 1.
             curr_graph = noramlize_graph(curr_graph)
             graphs.append(curr_graph)
-    graphs = np.array(graphs)
+    graphs = np.array(graphs, dtype=object)
     for i in range(graphs.shape[0]):
         graphs[i] = np.transpose(graphs[i], [2,0,1])
     return graphs, np.array(labels)
@@ -137,7 +137,7 @@ def split_to_batches(graphs, labels, size):
     for k in range(len(graphs)):
         r_graphs = r_graphs + np.split(graphs[k], [j for j in range(size, graphs[k].shape[0], size)])
         r_labels = r_labels + np.split(labels[k], [j for j in range(size, labels[k].shape[0], size)])
-    return np.array(r_graphs), np.array(r_labels)
+    return np.array(r_graphs, dtype=object), np.array(r_labels, dtype=object)
 
 
 # helper method to shuffle the same way graphs and labels arrays

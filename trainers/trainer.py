@@ -5,10 +5,9 @@ import torch.optim as optim
 
 from tqdm import tqdm
 import numpy as np
+import wandb
 
-import sys
-sys.path.append('../utils/')
-import doc_utils
+from utils import doc_utils
 
 class Trainer():
     def __init__(self, model, data_loader, config):
@@ -33,6 +32,14 @@ class Trainer():
                 test_acc, test_loss = self.test(cur_epoch)
                 # document results
                 doc_utils.write_to_file_doc(train_acc, train_loss, test_acc, test_loss, cur_epoch, self.config)
+                # Log metrics to wandb at each epoch
+                wandb.log({
+                    "epoch": cur_epoch,
+                    "train_acc": train_acc,
+                    "train_loss": train_loss,
+                    "val_acc": test_acc,
+                    "val_loss": test_loss
+                }, step=cur_epoch)
         if self.config.val_exist:
             # creates plots for accuracy and loss during training
             doc_utils.create_experiment_results_plot(self.config.exp_name, "accuracy", self.config.summary_dir)
@@ -120,9 +127,9 @@ class Trainer():
             label = np.expand_dims(label, 0)
             
             with torch.no_grad():
-                output = self.model(torch.tensor(graphs, dtype = torch.float32))
+                output = self.model(torch.tensor(graph, dtype = torch.float32))
                 predict = output.argmax(dim = 1, keepdim = True)
-                target = torch.from_numpy(np.array(labels)).to(torch.long)
+                target = torch.from_numpy(np.array(label)).to(torch.long)
                 loss = F.nll_loss(output, target)
                 correct = predict.eq(target.view_as(predict)).sum().item()
 

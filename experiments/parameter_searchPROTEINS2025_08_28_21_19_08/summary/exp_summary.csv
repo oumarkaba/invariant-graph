@@ -1,0 +1,4 @@
+,Unnamed: 0.1,Unnamed: 0,experiment_name,epoch,train_loss,train_accuracy,test_loss,test_accuracy,timestamp
+0,0.0,0.0,parameter_search,0,"tensor(123262.4531, grad_fn=<DivBackward0>)",0.5329341317365269,tensor(112900.9219),0.3783783783783784,2025_08_28_21_19_08
+1,0.0,,parameter_search,1,"tensor(508888.9062, grad_fn=<DivBackward0>)",0.4101796407185629,tensor(0.7199),0.4054054054054054,2025_08_28_21_19_08
+0,,,parameter_search,2,"tensor(0.1879, grad_fn=<DivBackward0>)",0.5349301397205589,tensor(0.6761),0.5945945945945946,2025_08_28_21_19_08

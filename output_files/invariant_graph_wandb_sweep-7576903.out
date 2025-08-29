@@ -1,0 +1,356 @@
+wandb: Starting wandb agent 🕵️
+2025-08-28 22:35:44,555 - wandb.wandb_agent - INFO - Running runs: []
+2025-08-28 22:35:44,787 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:35:44,787 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.6
+	learning_rate: 0.00512
+2025-08-28 22:35:44,790 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.6 --learning_rate=0.00512
+2025-08-28 22:35:49,797 - wandb.wandb_agent - INFO - Running runs: ['4izfrj94']
+missing or invalid arguments [Errno 2] No such file or directory: 'None'
+2025-08-28 22:35:54,863 - wandb.wandb_agent - INFO - Cleaning up finished run: 4izfrj94
+2025-08-28 22:35:55,156 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:35:55,156 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.7
+	learning_rate: 8e-05
+2025-08-28 22:35:55,159 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.7 --learning_rate=8e-05
+2025-08-28 22:36:00,169 - wandb.wandb_agent - INFO - Running runs: ['3qp3fcps']
+missing or invalid arguments [Errno 2] No such file or directory: 'None'
+2025-08-28 22:36:05,225 - wandb.wandb_agent - INFO - Cleaning up finished run: 3qp3fcps
+2025-08-28 22:36:05,512 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:36:05,512 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.7
+	learning_rate: 0.00032
+2025-08-28 22:36:05,514 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.7 --learning_rate=0.00032
+2025-08-28 22:36:10,525 - wandb.wandb_agent - INFO - Running runs: ['ggovz6u1']
+missing or invalid arguments [Errno 2] No such file or directory: 'None'
+2025-08-28 22:36:15,587 - wandb.wandb_agent - INFO - Cleaning up finished run: ggovz6u1
+2025-08-28 22:36:15,846 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:36:15,847 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.7
+	learning_rate: 0.00128
+2025-08-28 22:36:15,849 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.7 --learning_rate=0.00128
+2025-08-28 22:36:20,857 - wandb.wandb_agent - INFO - Running runs: ['gubj7ans']
+missing or invalid arguments [Errno 2] No such file or directory: 'None'
+2025-08-28 22:36:25,906 - wandb.wandb_agent - INFO - Cleaning up finished run: gubj7ans
+2025-08-28 22:36:26,162 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:36:26,162 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.7
+	learning_rate: 0.00512
+2025-08-28 22:36:26,165 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.7 --learning_rate=0.00512
+2025-08-28 22:36:31,173 - wandb.wandb_agent - INFO - Running runs: ['gbm530aw']
+missing or invalid arguments [Errno 2] No such file or directory: 'None'
+2025-08-28 22:36:36,237 - wandb.wandb_agent - INFO - Cleaning up finished run: gbm530aw
+2025-08-28 22:36:36,427 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:36:36,427 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.8
+	learning_rate: 8e-05
+2025-08-28 22:36:36,430 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.8 --learning_rate=8e-05
+2025-08-28 22:36:41,437 - wandb.wandb_agent - INFO - Running runs: ['88slqmq4']
+missing or invalid arguments [Errno 2] No such file or directory: 'None'
+2025-08-28 22:36:46,496 - wandb.wandb_agent - INFO - Cleaning up finished run: 88slqmq4
+2025-08-28 22:36:46,667 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:36:46,667 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.8
+	learning_rate: 0.00032
+2025-08-28 22:36:46,670 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.8 --learning_rate=0.00032
+2025-08-28 22:36:51,677 - wandb.wandb_agent - INFO - Running runs: ['c6ra6x6g']
+missing or invalid arguments [Errno 2] No such file or directory: 'None'
+2025-08-28 22:36:56,727 - wandb.wandb_agent - INFO - Cleaning up finished run: c6ra6x6g
+2025-08-28 22:36:56,942 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:36:56,942 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.8
+	learning_rate: 0.00128
+2025-08-28 22:36:56,945 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.8 --learning_rate=0.00128
+2025-08-28 22:37:01,953 - wandb.wandb_agent - INFO - Running runs: ['ylzas0en']
+missing or invalid arguments [Errno 2] No such file or directory: 'None'
+2025-08-28 22:37:07,021 - wandb.wandb_agent - INFO - Cleaning up finished run: ylzas0en
+2025-08-28 22:37:07,269 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:37:07,269 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.8
+	learning_rate: 0.00512
+2025-08-28 22:37:07,271 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.8 --learning_rate=0.00512
+2025-08-28 22:37:12,281 - wandb.wandb_agent - INFO - Running runs: ['6ewic0t4']
+missing or invalid arguments [Errno 2] No such file or directory: 'None'
+2025-08-28 22:37:17,346 - wandb.wandb_agent - INFO - Cleaning up finished run: 6ewic0t4
+2025-08-28 22:37:17,506 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:37:17,506 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.9
+	learning_rate: 8e-05
+2025-08-28 22:37:17,508 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.9 --learning_rate=8e-05
+2025-08-28 22:37:22,517 - wandb.wandb_agent - INFO - Running runs: ['5r26uag0']
+missing or invalid arguments [Errno 2] No such file or directory: 'None'
+2025-08-28 22:37:27,570 - wandb.wandb_agent - INFO - Cleaning up finished run: 5r26uag0
+2025-08-28 22:37:27,836 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:37:27,836 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.9
+	learning_rate: 0.00032
+2025-08-28 22:37:27,839 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.9 --learning_rate=0.00032
+2025-08-28 22:37:32,849 - wandb.wandb_agent - INFO - Running runs: ['o2r3j3u6']
+missing or invalid arguments [Errno 2] No such file or directory: 'None'
+2025-08-28 22:37:37,902 - wandb.wandb_agent - INFO - Cleaning up finished run: o2r3j3u6
+2025-08-28 22:37:38,193 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:37:38,194 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.9
+	learning_rate: 0.00128
+2025-08-28 22:37:38,196 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.9 --learning_rate=0.00128
+2025-08-28 22:37:43,205 - wandb.wandb_agent - INFO - Running runs: ['n4u2l0qq']
+missing or invalid arguments [Errno 2] No such file or directory: 'None'
+2025-08-28 22:37:48,279 - wandb.wandb_agent - INFO - Cleaning up finished run: n4u2l0qq
+2025-08-28 22:37:48,632 - wandb.wandb_agent - INFO - Agent received command: run
+2025-08-28 22:37:48,632 - wandb.wandb_agent - INFO - Agent starting run with config:
+	decay: 0.9
+	learning_rate: 0.00512
+2025-08-28 22:37:48,635 - wandb.wandb_agent - INFO - About to run command: /usr/bin/env python main_scripts/main_10fold_experiment.py --decay=0.9 --learning_rate=0.00512
+2025-08-28 22:37:53,645 - wandb.wandb_agent - INFO - Running runs: ['gw73raxk']
+missing or invalid arguments [Errno 2] No such file or directory: 'None'
+2025-08-28 22:37:58,705 - wandb.wandb_agent - INFO - Cleaning up finished run: gw73raxk
+2025-08-28 22:38:03,821 - wandb.wandb_agent - INFO - Running runs: []
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+wandb: ERROR Error while calling W&B API: agent not found (<Response [404]>)
+[2025-08-28T22:56:07.401] error: *** JOB 7576903 ON cn-a005 CANCELLED AT 2025-08-28T22:56:07 DUE to SIGNAL Terminated ***
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Thu Aug 28 22:56:07 2025
+Driver Version                            : 580.65.06
+CUDA Version                              : 13.0
+
+Attached GPUs                             : 1
+GPU 00000000:39:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes                   : None
+
+Thu Aug 28 22:56:07 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Quadro RTX 8000                On  |   00000000:39:00.0 Off |                    0 |
+| 33%   27C    P8             25W /  260W |       1MiB /  46080MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
